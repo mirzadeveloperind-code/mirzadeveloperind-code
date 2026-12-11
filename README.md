@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Mahnoor Mirza
 
-### 💻 Full-Stack Web Developer | 5+ Years of Experience
+### 💻 UI Developer & Web Developer | 5+ Years of Experience
 
 I'm a Full-Stack Web Developer with a B.E. in Information Technology and experience building responsive websites, interactive user interfaces, and database-driven web applications.
 
